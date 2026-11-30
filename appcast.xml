@@ -3,6 +3,15 @@
     <channel>
         <title>Capture</title>
         <item>
+            <title>Capture 0.4.1</title>
+            <pubDate>Mon, 30 Nov 2026 17:35:39 GMT</pubDate>
+            <sparkle:version>202611301707</sparkle:version>
+            <sparkle:shortVersionString>0.4.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text">Recording a window no longer quits Capture as it starts.</description>
+            <enclosure url="https://github.com/EveryInc/checks-downloads/releases/download/v0.4.1/Capture-0.4.1.dmg" length="8767501" type="application/octet-stream" sparkle:edSignature="QIEPX/F5myrEfIeQCU94SeToyd7luaAc3hSG1VtGkQoiscCZRbCmAr7kI94a43btyTKO3ygSV3mHFCjB4wkMBQ==" />
+        </item>
+        <item>
             <title>Capture 0.4</title>
             <pubDate>Sat, 28 Nov 2026 00:12:14 GMT</pubDate>
             <sparkle:version>202611280003</sparkle:version>
