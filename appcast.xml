@@ -3,6 +3,22 @@
     <channel>
         <title>Capture</title>
         <item>
+            <title>Capture 0.5</title>
+            <pubDate>Mon, 30 Nov 2026 21:02:10 GMT</pubDate>
+            <sparkle:version>202611302038</sparkle:version>
+            <sparkle:shortVersionString>0.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text">Capture now sends each note to Checks when you keep it, if it names a released model. Any other waits for Send.
+
+Several screenshots in one note.
+Pause a recording, and go on.
+Delete a note here and it comes off Checks.
+A note made while looking at a note on Checks is about that note.
+Words you select light up, on the screen and in the picture.
+Say the model, 1m and effort, or click to fix them. Search can filter by them.</description>
+            <enclosure url="https://github.com/EveryInc/checks-downloads/releases/download/v0.5/Capture-0.5.dmg" length="20749282" type="application/octet-stream" sparkle:edSignature="Wvt5fDhfaOlws6617qwigdcFjDyweZZynFcQW+AOgbBmpKvfC5H+X3V9FnQA4lCJPQj5/aM4np01UROrVKkZAw==" />
+        </item>
+        <item>
             <title>Capture 0.4.1</title>
             <pubDate>Mon, 30 Nov 2026 17:35:39 GMT</pubDate>
             <sparkle:version>202611301707</sparkle:version>
