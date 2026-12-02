@@ -3,6 +3,17 @@
     <channel>
         <title>Capture</title>
         <item>
+            <title>Capture 0.5.1</title>
+            <pubDate>Wed, 02 Dec 2026 18:02:15 GMT</pubDate>
+            <sparkle:version>202612020534</sparkle:version>
+            <sparkle:shortVersionString>0.5.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text">Cancel a recording: the × on the bar throws it away, nothing kept.
+A long note shows its first lines; click for the rest.
+A note's words no longer run over the buttons under them.</description>
+            <enclosure url="https://github.com/EveryInc/checks-downloads/releases/download/v0.5.1/Capture-0.5.1.dmg" length="20886271" type="application/octet-stream" sparkle:edSignature="EyMIhgSofNgKIe65CdRaHGGO0S2o8ZIPuMGb4rLqXTdyFMlRqYBXg7KyGT1jpmT8QH/z59Twd7pteVmlhkRnCQ==" />
+        </item>
+        <item>
             <title>Capture 0.5</title>
             <pubDate>Mon, 30 Nov 2026 21:02:10 GMT</pubDate>
             <sparkle:version>202611302038</sparkle:version>
