@@ -3,6 +3,17 @@
     <channel>
         <title>Capture</title>
         <item>
+            <title>Capture 0.5.3</title>
+            <pubDate>Thu, 03 Dec 2026 22:11:17 GMT</pubDate>
+            <sparkle:version>202612032206</sparkle:version>
+            <sparkle:shortVersionString>0.5.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text">Choose several notes in the Capture window and right-click: export them as a folder, or copy their words.
+Choose which microphone Capture uses from its menu, without changing the Mac's own.
+A clip with a lot moving on a large screen is now sent at a fraction of the size.</description>
+            <enclosure url="https://github.com/EveryInc/checks-downloads/releases/download/v0.5.3/Capture-0.5.3.dmg" length="21046811" type="application/octet-stream" sparkle:edSignature="bLD8oPajbQHcNE6z4pxp2bcIe1QufBc6XgCK7Y8Wtt3fZrYKHLpNNCEts2/X0Bmqlm0B8x5K4bhywPMAUwMnBA==" />
+        </item>
+        <item>
             <title>Capture 0.5.2</title>
             <pubDate>Thu, 03 Dec 2026 00:11:43 GMT</pubDate>
             <sparkle:version>202612022124</sparkle:version>
