@@ -3,6 +3,15 @@
     <channel>
         <title>Capture</title>
         <item>
+            <title>Capture 0.5.2</title>
+            <pubDate>Thu, 03 Dec 2026 00:11:43 GMT</pubDate>
+            <sparkle:version>202612022124</sparkle:version>
+            <sparkle:shortVersionString>0.5.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text">A clip with a lot moving in it no longer fails to send.</description>
+            <enclosure url="https://github.com/EveryInc/checks-downloads/releases/download/v0.5.2/Capture-0.5.2.dmg" length="20946926" type="application/octet-stream" sparkle:edSignature="DKlPlNRi9Lp6XXeKg0owR98S7MM6OTv7msnjkXdPRoLy8PPmgltWN5HKEGAZ4AZ86rBY2DddHdc8mIM0hZWiCg==" />
+        </item>
+        <item>
             <title>Capture 0.5.1</title>
             <pubDate>Wed, 02 Dec 2026 18:02:15 GMT</pubDate>
             <sparkle:version>202612020534</sparkle:version>
