@@ -3,6 +3,19 @@
     <channel>
         <title>Capture</title>
         <item>
+            <title>Capture 0.5.4</title>
+            <pubDate>Fri, 04 Dec 2026 16:50:59 GMT</pubDate>
+            <sparkle:version>202612041634</sparkle:version>
+            <sparkle:shortVersionString>0.5.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text">Capture 0.5.4
+
+- While you record, the bar warns you when your microphone sends only static or no sound.
+- Also Testing: tick another model in the menu, and each note you keep is kept for both.
+- Notes that name no model now go to Checks by themselves and wait on your Desk, where only you see them until you file them under a model.</description>
+            <enclosure url="https://github.com/EveryInc/checks-downloads/releases/download/v0.5.4/Capture-0.5.4.dmg" length="21384919" type="application/octet-stream" sparkle:edSignature="hc6yiTaBEMQm+iKeeJQqGGBiG27Uzp58OfcZbK99mzKH9wkjKk+Sw2T9dLuOwjkpsifnmpDtktNZPy1VHRTHDA==" />
+        </item>
+        <item>
             <title>Capture 0.5.3</title>
             <pubDate>Thu, 03 Dec 2026 22:11:17 GMT</pubDate>
             <sparkle:version>202612032206</sparkle:version>
