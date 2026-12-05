@@ -3,6 +3,18 @@
     <channel>
         <title>Capture</title>
         <item>
+            <title>Capture 0.5.5</title>
+            <pubDate>Sat, 05 Dec 2026 04:35:29 GMT</pubDate>
+            <sparkle:version>202612050352</sparkle:version>
+            <sparkle:shortVersionString>0.5.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text">Capture 0.5.5
+- When an agent's session on screen names a released model, a note now takes that model instead of one chosen earlier.
+- When you change the model of a clip you split, its moments move with it.
+- Fold a model's group in the Capture window, or hide it at the foot of the list.</description>
+            <enclosure url="https://github.com/EveryInc/checks-downloads/releases/download/v0.5.5/Capture-0.5.5.dmg" length="21517006" type="application/octet-stream" sparkle:edSignature="n5TetxgQ9ky19PkVyUjGGHnzWMA6+uqBkCG19M/1UpBPKdc+M5h4R2gihiL15/gZSwUMceorF9Ss2cCSrWc8Ag==" />
+        </item>
+        <item>
             <title>Capture 0.5.4</title>
             <pubDate>Fri, 04 Dec 2026 16:50:59 GMT</pubDate>
             <sparkle:version>202612041634</sparkle:version>
