@@ -3,6 +3,21 @@
     <channel>
         <title>Capture</title>
         <item>
+            <title>Capture 0.5.6</title>
+            <pubDate>Tue, 08 Dec 2026 03:21:39 GMT</pubDate>
+            <sparkle:version>202612080204</sparkle:version>
+            <sparkle:shortVersionString>0.5.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text">Capture 0.5.6
+
+- Choose which models show in the Capture window: click the eye beside the filter and untick the ones you are done testing. They wait under the hidden line at the foot of the list, and Show All brings them back.
+- Each note in the Capture window now says where it stands with Checks: a quiet tick once Checks has it, or "Waits for Send" when it will not go by itself. Hover over it to see why.
+- Copy for an Agent: right-click a note, or several, to copy a message you can paste into Claude, Codex or any agent, with your words and a folder of the pictures and clips.
+- The capture bar opens faster, and Capture finds the model of the agent session on screen much faster in long sessions. Large note libraries sort, filter and send faster.
+- The download is about half the size.</description>
+            <enclosure url="https://github.com/EveryInc/checks-downloads/releases/download/v0.5.6/Capture-0.5.6.dmg" length="9375979" type="application/octet-stream" sparkle:edSignature="CaCUAtqaj5Abuqo6myZvqJYZELeVJ0dClY1d+wuzIN6RKpdtrm9o+XUvg1e95FS8RFW2Rd4vgLwt+EQfuaYECA==" />
+        </item>
+        <item>
             <title>Capture 0.5.5</title>
             <pubDate>Sat, 05 Dec 2026 04:35:29 GMT</pubDate>
             <sparkle:version>202612050352</sparkle:version>
