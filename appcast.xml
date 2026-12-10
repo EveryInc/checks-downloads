@@ -3,6 +3,23 @@
     <channel>
         <title>Capture</title>
         <item>
+            <title>Capture 0.5.8</title>
+            <pubDate>Thu, 10 Dec 2026 09:33:39 GMT</pubDate>
+            <sparkle:version>202612100924</sparkle:version>
+            <sparkle:shortVersionString>0.5.8</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text">Capture 0.5.8
+
+- Notes about a released model go up by themselves. When the capture bar showed a released model, the note now sends to Checks after you keep it, as if you'd picked the model yourself. Early access models, notes with no model, and clips recovered after a crash still wait for Send.
+- The menu bar shows what's waiting. A number beside the icon counts notes waiting for Send, and "N Notes Wait for Send…" in the menu opens them.
+- Set your own shortcut. "Shortcut" in the menu lets you record a key combo in place of tapping left Shift twice. There's still one shortcut at a time, and macOS's own combos are refused.
+- Double Shift goes off less by accident. Shift sent by another app (an agent, dictation, a text expander), Shift-click, Shift with the scroll wheel, and Shift tapped while typing no longer open the bar.
+- New to Capture? A short tour shows four tips, each once, at the moment it's about, including where your notes go.
+- Capture from a result on Checks. A result's Capture button opens the bar for that result, and what you keep is filed on it, under the result's model.
+- Connecting starts at Checks' new address, checks-next.every.to. If you're already connected, nothing changes and you don't need to reconnect.</description>
+            <enclosure url="https://github.com/EveryInc/checks-downloads/releases/download/v0.5.8/Capture-0.5.8.dmg" length="9725950" type="application/octet-stream" sparkle:edSignature="CoWEfQ/iYTPBHDs5SgTnblqaU57BlCZeR5OiFdMh/jGn+aH8SZRHVBKDaHYHTH+7Q/5WaFaknYXk70doRFv9CQ==" />
+        </item>
+        <item>
             <title>Capture 0.5.7</title>
             <pubDate>Wed, 09 Dec 2026 19:13:18 GMT</pubDate>
             <sparkle:version>202612091755</sparkle:version>
