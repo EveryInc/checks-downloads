@@ -3,6 +3,28 @@
     <channel>
         <title>Capture</title>
         <item>
+            <title>Capture 0.5.9</title>
+            <pubDate>Fri, 11 Dec 2026 06:32:51 GMT</pubDate>
+            <sparkle:version>202612110342</sparkle:version>
+            <sparkle:shortVersionString>0.5.9</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text">Capture 0.5.9
+
+- See every note as it goes. A small panel under the menu bar icon follows the note you just kept: "Uploads in 0:15" with Discard, then Uploading with how far along it is, then Uploaded with Open. A note that waits says "Saved only" with an Upload button, and one that fails says why with Try Again.
+- Choose who can see a note. The same panel has Only Me, your team, Every, or Public (with Copy Link). A note kept while connected starts as your team's.
+- Early access notes can send by themselves. "Send Early Access Notes Automatically" at the top of the menu, off unless you turn it on, sends notes about a model that isn't released yet as soon as they're kept, as long as they're for Only Me or your team. Notes for everyone at Every or Public still wait for Send, and with the switch off, all of them do, as before.
+- Pick from the models you can use on Checks. "More Models" in the menu, and changing a kept note's model, now list the models Checks says you and your team can choose, and typing a name finishes it from that list, so a short name lands under the right model.
+- Model names come out right in a clip's words. When you say a model's name in a clip, Capture listens for the models it knows about and writes the name as it is, instead of a made-up word.
+- A note's words show once. In the Capture window, a clip's transcript is one folded line you can open, "As you first said it" shows only when it adds something, and Delete is in the ⋯ menu.
+- Clips upload much sooner. A clip that's already small enough goes as it was recorded instead of being remade first, and one that's too large is remade once at a size that fits.
+- Send counts only what's new. While a group sends, the heading counts only the notes Checks doesn't have yet, and older notes whose movies you deleted from your Mac no longer fail.
+- A group's chevron folds it. Clicking the arrow beside a model's name in the Capture window now opens and closes the group.
+- Updates come by themselves. From this version on, Capture looks for a new version every hour, downloads it, and puts it in when you quit, after ten minutes away from the Mac, or when the screen locks, never while you're recording or writing a note. About Capture and Check for Updates… are in the Capture menu at the top of the screen too.
+- A shorter menu. "Words Only" is gone from the menu bar menu.
+- If you were connected to Checks' old staging address, Capture moves you to checks-next.every.to by itself, with nothing to redo.</description>
+            <enclosure url="https://github.com/EveryInc/checks-downloads/releases/download/v0.5.9/Capture-0.5.9.dmg" length="10104172" type="application/octet-stream" sparkle:edSignature="JdZ16zD3rq7kPEu+9VUUUFwBO2G2tADmuvl55+9aMhvEjiOaAy+8F7XthqLU/QuG6gLmP6G+Z1kSqp9PIPsTBQ==" />
+        </item>
+        <item>
             <title>Capture 0.5.8</title>
             <pubDate>Thu, 10 Dec 2026 09:33:39 GMT</pubDate>
             <sparkle:version>202612100924</sparkle:version>
