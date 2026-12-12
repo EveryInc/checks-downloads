@@ -3,6 +3,22 @@
     <channel>
         <title>Capture</title>
         <item>
+            <title>Capture 0.5.11</title>
+            <pubDate>Sat, 12 Dec 2026 22:17:51 GMT</pubDate>
+            <sparkle:version>202612122213</sparkle:version>
+            <sparkle:shortVersionString>0.5.11</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text">Capture 0.5.11
+
+- Folders of your own. Right-click the empty part of the Capture window's list, choose New Folder, and drag notes onto it. A note in a folder keeps its model. Folders stay on your Mac.
+- Drop screenshots on the window. Pictures dragged onto the Capture window become one note with all of them, up to ten, about the model your new notes are about.
+- Copy Link. Right-click a note for a link to its page on Checks, ready to paste into Slack.
+- Updates at the top. When a new version is waiting, "Update to Capture" is the first row of the menu bar menu.
+- Left Shift twice, explained. When it only works with Capture in front, Capture says so and opens the Accessibility setting that makes it work everywhere.
+- No more effort levels. A note says its model and 1m only. Older notes keep what they had, and nothing is sent about effort.</description>
+            <enclosure url="https://github.com/EveryInc/checks-downloads/releases/download/v0.5.11/Capture-0.5.11.dmg" length="10493875" type="application/octet-stream" sparkle:edSignature="9CBnh4e07QQC6p3a0QEf2e9Vb0eyii6J87nsTctU44UC2IneCDihWUQ+P4QababICUVwGTdkQa2dZIjptu8nCg==" />
+        </item>
+        <item>
             <title>Capture 0.5.10</title>
             <pubDate>Sat, 12 Dec 2026 02:17:54 GMT</pubDate>
             <sparkle:version>202612120215</sparkle:version>
