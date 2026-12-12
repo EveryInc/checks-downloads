@@ -3,6 +3,19 @@
     <channel>
         <title>Capture</title>
         <item>
+            <title>Capture 0.5.10</title>
+            <pubDate>Sat, 12 Dec 2026 02:17:54 GMT</pubDate>
+            <sparkle:version>202612120215</sparkle:version>
+            <sparkle:shortVersionString>0.5.10</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text">Capture 0.5.10
+
+- Add a video you already have. "Add a Video…" in the menu bar menu, or a video dropped on the Capture window, becomes a note with the video's own sound. Nothing is recorded, what's said in the video isn't turned into your words, and you type what you noticed. It goes to Checks by the same rules as a clip you record.
+- The model comes from the result you're looking at. When a result is open on Checks, the capture bar and the menu show that result's model, and your note is filed under it. If several models' results are on screen, it's the one under your pointer. A model you say or click for the note still comes first, and notes about early access models wait for Send as before.
+- Who can see a clip is there from the start. The choice is on the panel under the menu bar icon from the countdown on. Before this, the first clip after an update could go out without it, to everyone at Every instead of your team.</description>
+            <enclosure url="https://github.com/EveryInc/checks-downloads/releases/download/v0.5.10/Capture-0.5.10.dmg" length="10245539" type="application/octet-stream" sparkle:edSignature="OamKRwO3sBObeLIcNFFSIq9uBWqgTjMrMy2JEkwDA50eeqDQS0bAJ1cT5fdbr3E8lfMAPVJdbjNSLoeeTbE6Bg==" />
+        </item>
+        <item>
             <title>Capture 0.5.9</title>
             <pubDate>Fri, 11 Dec 2026 06:32:51 GMT</pubDate>
             <sparkle:version>202612110342</sparkle:version>
