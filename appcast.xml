@@ -3,6 +3,21 @@
     <channel>
         <title>Capture</title>
         <item>
+            <title>Capture 0.5.12</title>
+            <pubDate>Tue, 15 Dec 2026 18:07:01 GMT</pubDate>
+            <sparkle:version>202612150136</sparkle:version>
+            <sparkle:shortVersionString>0.5.12</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text">Capture 0.5.12
+
+- Clips have the Mac's sound. What plays on your Mac (a video, a page, an app) is recorded with your voice, set a little lower while you talk. Your words still come only from your microphone. "Record Computer Sound" in the menu bar menu turns it off.
+- Record on macOS 14. Screen, area and window recording now work on Sonoma too, with your voice.
+- Restart counts down again. The arrow on a recording's bar counts 3, 2, 1 before it records again, as a new recording does.
+- Left Shift twice, put right. If the Capture switch in Accessibility shows on but the double tap only works with Capture in front, "Turn On Left Shift Twice in Every App…" now resets that switch so you can turn it on again.
+- A clearer installer. The download opens on a window that shows where to drag Capture.</description>
+            <enclosure url="https://github.com/EveryInc/checks-downloads/releases/download/v0.5.12/Capture-0.5.12.dmg" length="10698240" type="application/octet-stream" sparkle:edSignature="UP5dhla3AcS7nzO+yr9FQ+ihunR+CNGSp31zKl8DzKtukA5Ur19N4Ihj3X5O4aggGC7vHkJo+FkFeH8alTm/CA==" />
+        </item>
+        <item>
             <title>Capture 0.5.11</title>
             <pubDate>Sat, 12 Dec 2026 22:17:51 GMT</pubDate>
             <sparkle:version>202612122213</sparkle:version>
