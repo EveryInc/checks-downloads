@@ -3,6 +3,17 @@
     <channel>
         <title>Capture</title>
         <item>
+            <title>Capture 0.5.13</title>
+            <pubDate>Wed, 16 Dec 2026 05:27:58 GMT</pubDate>
+            <sparkle:version>202612160525</sparkle:version>
+            <sparkle:shortVersionString>0.5.13</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text">Capture 0.5.13
+
+- Upload clips from an older Mac. Before macOS 26, Capture can't turn what you say into text, and a clip with your voice said "Upload failed" with a Try Again that couldn't work. It now says "Saved only" with an Upload button, and one click sends the clip with its sound, without written words. Clips that were stuck can be uploaded too.</description>
+            <enclosure url="https://github.com/EveryInc/checks-downloads/releases/download/v0.5.13/Capture-0.5.13.dmg" length="10712576" type="application/octet-stream" sparkle:edSignature="u7rPd5LnA2Y94SshGCi2si+2T4toHu3KNMuuV/MwfCiCBKEjjyEBhWRn00DL8Tvmhgo5gWSYJfrxeTxQf7F0Dw==" />
+        </item>
+        <item>
             <title>Capture 0.5.12</title>
             <pubDate>Tue, 15 Dec 2026 18:07:01 GMT</pubDate>
             <sparkle:version>202612150136</sparkle:version>
