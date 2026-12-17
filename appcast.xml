@@ -3,6 +3,25 @@
     <channel>
         <title>Capture</title>
         <item>
+            <title>Capture 0.5.14</title>
+            <pubDate>Thu, 17 Dec 2026 20:47:10 GMT</pubDate>
+            <sparkle:version>202612172039</sparkle:version>
+            <sparkle:shortVersionString>0.5.14</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text">Capture 0.5.14
+
+- Left Shift twice keeps working. After a recording it could stop opening the capture bar until Capture was reopened. It no longer does.
+- One note for several models. When you test two or more models at once, a recording is one note with one video, filed under each of them, instead of a copy for each.
+- A new capture bar. Everything is in one row, with a microphone you can turn off. With it off, record or take a screenshot without talking and write about it later.
+- A new Capture window. A sidebar has all your notes, your folders and your models. Drag notes, videos and pictures onto a folder.
+- Your voice, whichever microphone you use. A voice on a microphone's second channel is no longer lost, and if macOS gives Capture no sound from the microphone, Capture opens it another way.
+- Talk over a video. Play a video you added and say what you think as it runs. Keep any frame as its picture.
+- Record a reaction. Your camera goes in the corner of a video you added. Reactions stay on your Mac.
+- Help with screen recording. A guide shows which switch to turn on when macOS hasn't allowed Capture to record the screen.
+- The right model. When Codex reviews its own commands, that reviewer is no longer taken for the model you are testing.</description>
+            <enclosure url="https://github.com/EveryInc/checks-downloads/releases/download/v0.5.14/Capture-0.5.14.dmg" length="11143680" type="application/octet-stream" sparkle:edSignature="Quc8OQCUhe8dYnJxNhEr5y9Liafd9faxOuajixUhR/BAXPTg0mhQsLhEPWFVB8rmbSpL4lVk7BNg5p3QsjOWBw==" />
+        </item>
+        <item>
             <title>Capture 0.5.13</title>
             <pubDate>Wed, 16 Dec 2026 05:27:58 GMT</pubDate>
             <sparkle:version>202612160525</sparkle:version>
