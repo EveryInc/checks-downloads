@@ -3,6 +3,19 @@
     <channel>
         <title>Capture</title>
         <item>
+            <title>Capture 0.5.15</title>
+            <pubDate>Tue, 22 Dec 2026 22:16:31 GMT</pubDate>
+            <sparkle:version>202612180329</sparkle:version>
+            <sparkle:shortVersionString>0.5.15</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text">Capture 0.5.15
+
+- The red lines move with every microphone. With some, such as a DJI Mic Mini or a Studio Display, they lay still while you talked, though your voice was recorded. A voice on such a microphone's second channel is no longer lost either.
+- Find a model by typing. With the capture bar open, start typing a model's name and press Return. Choose Auto to let Capture work out the model again.
+- Clicking the menu bar icon no longer stops a recording. It opens the menu, where you can pause, restart, stop and keep, or discard it.</description>
+            <enclosure url="https://github.com/EveryInc/checks-downloads/releases/download/v0.5.15/Capture-0.5.15.dmg" length="11205632" type="application/octet-stream" sparkle:edSignature="lkLfpHLjxN9pZKlQVqi421aApp60XtKURhoDPZQZ4MKGUGftS4HtUXRMeLym7WStJITHciIeIbvdOWzvgfeVBw==" />
+        </item>
+        <item>
             <title>Capture 0.5.14</title>
             <pubDate>Thu, 17 Dec 2026 20:47:10 GMT</pubDate>
             <sparkle:version>202612172039</sparkle:version>
