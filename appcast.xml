@@ -3,6 +3,23 @@
     <channel>
         <title>Capture</title>
         <item>
+            <title>Capture 0.5.16</title>
+            <pubDate>Thu, 24 Dec 2026 20:37:15 GMT</pubDate>
+            <sparkle:version>202612232327</sparkle:version>
+            <sparkle:shortVersionString>0.5.16</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text">Capture 0.5.16
+
+- Move a note to another model by dragging it. Filed under the wrong one? Drag it onto the right one in the sidebar, one note or several at once. Command-Z puts it back.
+- A long note opens on its summary. Once Checks has summed a note up, that line leads it here too, and everything you said is one click under it, in Transcript. A clip's timed lines are now called Timestamps.
+- Paste pictures in. Copy a picture anywhere, click in the Capture window and press Command-V to add it as a note.
+- The right model for Claude sessions in the cloud. Capture reads the model shown in the Claude app's window, even if you had picked another one earlier.
+- Under a video you added, Comment by Voice, Record Reaction and Keep This Frame are now icons. Hold the pointer over one to see what it does.
+- Playing a video you added no longer turns on your microphone. Press the microphone under it when you want to talk over it.
+- "Add a Video…" is gone from the menu bar icon's menu. Drag a video into the Capture window, or choose Add Pictures or Videos… in the File menu.</description>
+            <enclosure url="https://github.com/EveryInc/checks-downloads/releases/download/v0.5.16/Capture-0.5.16.dmg" length="11353600" type="application/octet-stream" sparkle:edSignature="6tUG9HPD5CtIWb7qo9gA4s/kmrwOaoS7/5iDPKZ1YJAqz1f0yYReqTQpW67OEwx/IOaalgX6YPcZfAsFaoa4Cg==" />
+        </item>
+        <item>
             <title>Capture 0.5.15</title>
             <pubDate>Tue, 22 Dec 2026 22:16:31 GMT</pubDate>
             <sparkle:version>202612180329</sparkle:version>
